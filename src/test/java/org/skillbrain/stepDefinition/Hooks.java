@@ -14,6 +14,7 @@ import java.io.IOException;
 
 public class Hooks {
 
+    public static WebDriver driver;
     private TestContextSetup testContextSetup;
 
     public Hooks(TestContextSetup testContextSetup) {

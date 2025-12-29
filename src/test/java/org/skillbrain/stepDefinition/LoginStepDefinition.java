@@ -1,7 +1,6 @@
 package org.skillbrain.stepDefinition;
 
 import io.cucumber.java.en.Given;
-import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import org.skillbrain.page.LoginPage;
 import org.skillbrain.utilities.TestContextSetup;

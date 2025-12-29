@@ -1,14 +1,13 @@
 package org.skillbrain.stepDefinition;
 
 import io.cucumber.java.en.Then;
+
 import org.skillbrain.page.HomePage;
-import org.skillbrain.page.LoginPage;
 import org.skillbrain.utilities.TestContextSetup;
 
 public class HomePageStepDefinition {
-
-    private TestContextSetup testContextSetup;
     private HomePage homePage;
+    private TestContextSetup testContextSetup;
 
     public HomePageStepDefinition(TestContextSetup testContextSetup) {
         this.testContextSetup = testContextSetup;

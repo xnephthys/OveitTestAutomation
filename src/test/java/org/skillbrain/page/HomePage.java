@@ -12,7 +12,7 @@ public class HomePage extends BasePage {
 
     private WebDriver driver;
 
-    @FindBy(xpath = "//span[normalize-space()='Create attraction']")
+    @FindBy(xpath = "//span[normalize-space()='Create event']")
     private WebElement createEventButton;
 
     public HomePage(WebDriver driver) {
@@ -23,7 +23,7 @@ public class HomePage extends BasePage {
 
 
     public void checkUserIsLoggedIn() {
-        waitForText("My attractions", Duration.ofSeconds(10));
+        waitForText("Events", Duration.ofSeconds(10));
         Assert.assertTrue(createEventButton.isDisplayed());
     }
 }
